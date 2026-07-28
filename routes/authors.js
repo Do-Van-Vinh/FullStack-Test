@@ -26,6 +26,7 @@ router.get("/new", (req, res) => {
 
 //Create Authors
 router.post("/", async (req, res) => {
+  console.log("body:", req.body);
   const author = new Author({
     name: req.body.name,
   });
