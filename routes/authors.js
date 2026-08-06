@@ -83,21 +83,6 @@ router.put("/:id", async (req, res) => {
   }
 });
 
-// router.delete("/:id", async (req, res) => {
-//   let author;
-//   try {
-//     author = await Author.findById(req.params.id);
-//     await author.remove();
-//     res.redirect("/authors");
-//   } catch (err) {
-//     if (author == null) {
-//       res.redirect("/");
-//     } else {
-//       res.redirect(`/authors/${author.id}`);
-//     }
-//   }
-// });
-
 router.delete("/:id", async (req, res) => {
   let author;
   try {
